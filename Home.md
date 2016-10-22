@@ -1,1 +1,1 @@
-Welcome to the libgdx-demo-superjumper wiki!
+please delete this page, sorry
